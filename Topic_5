@@ -1,0 +1,28 @@
+Topic 5. Role Fit: Building & Leading Vinci’s Korea Presence (L1 → L4)
+🔹 L1 (Base Question)
+Q: "As our first Principal Thermal Solutions Engineer in Korea, how would you drive adoption at accounts like Samsung or SK Hynix in your first 90 days?"
+🎯 Anchor Keyword: Speak the Customer's Language & Zero-Friction API Integration
+
+🗣️ Answer:
+"Having worked inside Samsung as a Principal Engineer, I know why new CAE tools get stuck in PoC purgatory: strict data security, skepticism of AI accuracy, and friction with legacy tools like Ansys Icepak, Flotherm, or Star-CCM+. In my first 90 days, I’ll help their core thermal teams define a sanitized golden benchmark geometry, run a head-to-head accuracy and speed comparison, and write Python automation wrappers so Vinci plugs directly into their existing design loop."
+
+🔹 L2 (1st Deep-Dive: Overcoming On-Premise & IP Security Hurdles)
+Q: "Korean semiconductor companies are notoriously strict about sending CAD or GDS/ECAD data to the cloud. How will you handle that objection?"
+🎯 Anchor Keyword: Synthetic / Parameterized Proxy Benchmarks → On-Prem / VPC Deployment
+
+🗣️ Answer:
+"You can never wait 6 months for security clearance just to start a PoC. My strategy is two-phased: in Phase 1 (Weeks 1–4), I build a parameterized proxy geometry that mirrors their exact physical regime (e.g., an HBM3E/4 stack with micro-bumps and cold plate) using open or sanitized specs so they can evaluate Vinci immediately outside their firewall. Once the engineering lead is convinced, we trigger Phase 2: an air-gapped on-premise server or private VPC deployment championed by their internal executive sponsor."
+
+🔹 L3 (2nd Deep-Dive: Handling Live PoC Discrepancies)
+Q: "Suppose during a critical PoC with a customer, Vinci's prediction differs from their trusted Ansys Icepak baseline by 12%. What do you do?"
+🎯 Anchor Keyword: Mesh-Independence & B.C. Audit (Don't Assume Legacy Baseline is Ground Truth)
+
+🗣️ Answer:
+"First, I don't panic or assume the customer's baseline is absolute ground truth. In industrial practice, legacy Icepak/Flotherm models often use coarse meshes or simplified lumped resistances to save compute time. I would sit down with the customer engineer to audit three things: boundary condition equivalence, material property tables, and mesh convergence. If their coarse mesh was under-resolving a thermal plume, proving that Vinci matches a fine-mesh reference actually turns a discrepancy into our biggest technical win; if it's an edge case in our solver, I isolate the exact minimal reproducible example for our Palo Alto core team."
+
+🔹 L4 (3rd Deep-Dive: Product Feedback Loop to Palo Alto HQ)
+Q: "Working remotely from Korea, how will you collaborate with our core Physics AI and Solver R&D teams in Palo Alto?"
+🎯 Anchor Keyword: Translate Customer Pain into Mathematical Specs, Not Vague Feature Requests
+
+🗣️ Answer:
+"Because I have a Ph.D. from MIT, worked in Silicon Valley, and coded solvers and PINNs myself, I don't just toss vague customer complaints over the fence. When a Korean customer needs a feature—say, orthotropic TIM modeling or JEDEC compact thermal model (DELPHI/2R) export—I will translate that into clear mathematical specifications, test cases, and Python prototype scripts, bridging the time zone gap with structured, high-bandwidth technical documentation."
