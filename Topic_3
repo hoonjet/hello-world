@@ -1,0 +1,28 @@
+Topic 3. Hardcore CFD & Thermal-Fluid Fundamentals (L1 → L4)
+🔹 L1 (Base Question)
+Q: "In microchannel cold plates or electronics cooling CFD, how do you select your turbulence model and near-wall mesh strategy?"
+🎯 Anchor Keyword: Laminar-to-Turbulent Transition & $k\text{-}\omega$ SST with $y^+ < 1$
+
+🗣️ Answer:
+"In liquid cold plates, headers and manifolds are turbulent, while the microchannels themselves often operate in the laminar or transitional regime (Re ≈ 500 to 3,000) with strong entrance effects. Because convective thermal resistance is dominated by the conductive sublayer at the wall, standard wall functions fail. I always build prism layers to resolve y⁺ < 1 and use k-ω SST (with low-Re corrections) or laminar solvers depending on the local Reynolds number."
+
+🔹 L2 (1st Deep-Dive: Variable Properties & Two-Phase Boiling)
+Q: "How do temperature-dependent fluid properties or localized two-phase boiling change your modeling strategy?"
+🎯 Anchor Keyword: Viscosity Drop $\mu(T)$ Coupling & Two-Phase CHF / Dry-out Risk
+
+🗣️ Answer:
+"For single-phase water or PG25, viscosity drops significantly as temperature rises. That means hotter channels experience lower hydraulic resistance, altering flow distribution—so coupling μ(T) is mandatory. If heat flux pushes the coolant into subcooled boiling (two-phase), heat transfer jumps via latent heat, but vapor clogging, Ledinegg flow instability, and Critical Heat Flux (CHF) dry-out become the main risks. I’ve modeled these multiphase dynamics using VOF and Eulerian RPI wall-boiling frameworks."
+
+🔹 L3 (2nd Deep-Dive: Numerical Discretization & CHT Convergence)
+Q: "When running high-aspect-ratio meshes in thin TIMs and microchannels, what numerical schemes and solver settings prevent divergence?"
+🎯 Anchor Keyword: Coupled Pressure-Velocity Solver & Second-Order Upwind with Non-Orthogonal Correctors
+
+🗣️ Answer:
+"High-aspect-ratio cells in micron-thin TIM layers next to fluid cells create severe matrix stiffness. Instead of segregated SIMPLE, I prefer a coupled pressure-velocity solver (or pseudo-transient coupled CHT) which converges much faster for strong solid-fluid coupling. To avoid numerical diffusion in vortex-shedding pin-fins, I use Second-Order Upwind for momentum and energy, paired with non-orthogonal mesh correctors and AMG (Algebraic Multigrid) preconditioners."
+
+🔹 L4 (3rd Deep-Dive: Secondary Flows & Cavitation/Erosion Limits)
+Q: "If we just increase pump flow rate to boost heat transfer in a cold plate, what physical limits do we hit on the fluid side?"
+🎯 Anchor Keyword: Pumping Power ($\dot{V} \cdot \Delta P \propto u^3$) & Erosion-Corrosion / Cavitation
+
+🗣️ Answer:
+"Two hard walls: first, pumping power scales cubically with velocity (∝ u³) while convective Nu scales sub-linearly, so system COP collapses. Second, in copper microchannels, local velocities above 2 to 3 m/s trigger erosion-corrosion (oxide layer stripping), and sharp manifold turns can drop local static pressure below vapor pressure, causing cavitation damage. Good thermal design maximizes secondary Dean vortices without exceeding velocity and ΔP budgets."
