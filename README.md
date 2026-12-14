@@ -10,5 +10,4 @@ Sincerely,
 
 Changhoon Oh, Ph.D.
 
-choon.oh@samsung.com
-https://www.linkedin.com/in/ohchanghoon/
+
