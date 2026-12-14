@@ -1,0 +1,28 @@
+🧪 Topic 4. Simulation-to-Lab Calibration: Steady vs. Transient (L1 → L4)
+🔹 L1 (Base Question)
+Q: "Tell me about a time when your CFD or thermal model disagreed with lab measurements. How did you debug it?"
+🎯 Anchor Keyword: Boundary Condition Audit & Sensor Time-Constant Calibration
+
+🗣️ Answer:
+"At Tula and Samsung, 80% of discrepancies came from unmodeled boundary conditions or sensor artifacts, not the Navier-Stokes solver. When a cooling loop test disagreed with our model, I first audited parasitic heat losses and thermocouple mounting resistance. Then, using high-frequency telemetry, I decoupled the sensor thermal time constant from the actual fluid transient and performed inverse calibration on the contact resistance parameters, bringing the error under 3%."
+
+🔹 L2 (1st Deep-Dive: Transient Thermal Impedance Z_(th))
+Q: "How do you validate transient thermal performance—like pulsed AI workloads—rather than just steady-state R_(th)?"
+🎯 Anchor Keyword: Thermal Impedance ($Z_{th}$) & Cauer RC Network / Structure Functions
+
+🗣️ Answer:
+"Steady-state R_(th) hides layer-by-layer defects because everything is lumped together. For transient AI power spikes, I analyze the transient thermal impedance curve (Z_(th)(t)) under a step power input. By converting that response into a Cauer RC network (differential structure function, dC_(th)/dR_(th)), we isolate the thermal capacitance (C) and resistance (R) of each physical layer—die, TIM1, lid, TIM2, cold plate—to pinpoint exactly where a delamination or void exists."
+
+🔹 L3 (2nd Deep-Dive: TTV vs. Real Silicon Power Maps)
+Q: "Lab tests usually use a Thermal Test Vehicle (TTV) with uniform heaters, whereas real AI chips have dynamic hotspots. How do you bridge that gap?"
+🎯 Anchor Keyword: Superposition Principle / Thermal Influence Matrix
+
+🗣️ Answer:
+"A uniform heater underpredicts peak junction temperature ($T_{j,max}$) by a huge margin. When TTVs have multi-zone heaters, I excite each zone individually to measure the Thermal Influence Matrix (Green's function matrix, A_(ij) = ΔTᵢ / Q_j). Once our 3D CHT model matches that influence matrix on the TTV, we can confidently apply real, high-resolution silicon power maps and account for temperature-dependent leakage power ($P_{leakage}(T)$) in a closed loop."
+
+🔹 L4 (3rd Deep-Dive: Design of Experiments & Inverse Parameter Estimation)
+Q: "When you have multiple unknown parameters—like TIM conductivity, surface roughness, and manifold loss—how do you calibrate them without overfitting?"
+🎯 Anchor Keyword: Decoupled Physics Experiments (Isothermal Hydraulic $\rightarrow$ Conduction $\rightarrow$ CHT)
+
+🗣️ Answer:
+"If you tune all parameters simultaneously against a single CHT test, you get non-unique, overfitted values. I decouple the physics experimentally: first, run isothermal flow sweeps at different flow rates to lock in hydraulic roughness and Darcy-Forchheimer losses (ΔP vs. Q). Second, run Wilson-plot sweeps (varying Reynolds number at constant heat load) to separate solid/TIM conduction resistance from convective fluid resistance (1/U vs. Re⁻ⁿ)."
