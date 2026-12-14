@@ -1,10 +1,10 @@
 Topic 1. Bridging System-Level D2C Cooling & Chip/Package Thermal (L1 → L5)
 🔹 L1 (Base Question)
-Q: "Can you walk us through your D2C liquid cooling work at Samsung, and how it connects to semiconductor package-level thermal analysis?"
+Q: "Can you walk us through your D2C liquid cooling work at XX, and how it connects to semiconductor package-level thermal analysis?"
 🎯 Anchor Keyword: Coupled Boundary Condition at the Lid/TIM2 Interface
 
 🗣️ Answer:
-"At Samsung, I lead 3D CHT analysis of microchannel cold plates and 1D manifold flow distribution for high-density AI servers. Package-level thermal models often fail because they assume a simplified, uniform heat transfer coefficient (h) on top of the package lid. My work directly resolves that interface—coupling non-uniform die power maps and local hotspots with spatially varying convective heat transfer h(x,y) and pressure drop (ΔP) inside the cold plate microchannels."
+"At XX, I lead 3D CHT analysis of microchannel cold plates and 1D manifold flow distribution for high-density AI servers. Package-level thermal models often fail because they assume a simplified, uniform heat transfer coefficient (h) on top of the package lid. My work directly resolves that interface—coupling non-uniform die power maps and local hotspots with spatially varying convective heat transfer h(x,y) and pressure drop (ΔP) inside the cold plate microchannels."
 
 🔹 L2 (1st Deep-Dive: Physical Bottleneck)
 Q: "When coupling a 2.5D/3D chiplet package with a liquid cold plate, where does the largest thermal bottleneck or simulation error come from?"
