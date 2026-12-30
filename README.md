@@ -1,3 +1,33 @@
+### 1. 현재 수정본(`resume (1).pdf`) 최종 수정 체크리스트 (NVIDIA 및 유사 기업용)
+
+| 우선순위 | 위치 | 현재 표기 | 수정 제안 | 이유 |
+|---|---|---|---|---|
+| 필수 | 1p. Samsung Research (Skills) | `NVIDIA PhysicsNemo` | `NVIDIA PhysicsNeMo` | NVIDIA 자사 제품명 오타 (`Nemo` → `NeMo`) |
+| 필수 | 1p. Profile & Samsung Research | `Hands-on experience with ... Omniverse` / `NVIDIA Omniverse` | Profile: `familiarity with the NVIDIA Omniverse ecosystem` / 삼성 Skills: 삭제 | Omniverse 실무 부재에 대한 면접 검증 리스크 사전 차단 |
+| 필수 | 1p. Samsung Research (Skills) | `MATLAB/Simulink,Python(PyTorch` | `MATLAB/Simulink, Python (PyTorch` | 쉼표 뒤·괄호 앞 띄어쓰기 누락 |
+| 필수 | 1p. Personal Profile | `workflows—from` / `Networks — and` | `Networks—and` | 한 문장 내 대시(`—`) 공백 불일치 |
+| 필수 | 1p. GS Caltex | `Product Technology Team,Central R&D Center` | `Product Technology Team, Central R&D Center` | 쉼표 뒤 띄어쓰기 누락 |
+| 필수 | 2p. Patents (2번째) | `having the same , EP4325124A1` | `having the same, EP4325124A1` | 쉼표 앞 불필요한 공백 |
+| 필수 | 2p. Academic Papers (1번째) | `installation location,Journal of` | `installation location, Journal of` | 쉼표 뒤 띄어쓰기 누락 |
+| 권장 | 1p. 전체 (3곳) | `Star-CCM+`, `Numpy`, `LabView` | `STAR-CCM+`, `NumPy`, `LabVIEW` | 공식 상표명 대소문자 통일 |
+| 권장 | 1p. Skills > Miscellaneous | `Git.` | `Git` | 다른 줄과 맞추어 끝 마침표 제거 |
+| 권장 | 1p. 최상단 우측 (학사모 아이콘) | `Changhoon Oh` | `Google Scholar` | 이름 중복 제거 및 링크 식별성 개선 |
+
+---
+
+### 2. 두산(에너빌리티) · 한화(에어로스페이스 등) 지원 시 수정 가이드
+
+| 섹션 | NVIDIA 버전 (현재) | 두산 · 한화 지원용 수정 방향 | 수정 이유 |
+|---|---|---|---|
+| Personal Profile (요약) | AI-accelerated physics, Digital Twins, NVIDIA 생태계 전면 배치 | 고열유속(High Heat Flux) 열관리·다상유동·1D/3D CFD 및 실험 검증 전문가를 전면에 배치, AI는 '설계 최적화·해석 가속(AX)'으로 보조 언급 | 전통 중공업·방산 R&D는 물리적 정밀도와 검증 신뢰성을 최우선 평가 |
+| Samsung Research 경력 | `PhysicsNeMo`·`Omniverse`·AI-native 파이프라인 강조 | 마이크로채널/매니폴드 유동 분배, 압력강하·열저항 최적화, 1D/3D 열수력(Thermal-Hydraulic) 연성해석을 1순위로 강조 (Omniverse 삭제) | 발전·항공·SMR 냉각 계통 설계와 직접 연결되는 핵심 공학 역량 부각 |
+| Tula & GS Caltex 경력 | 상대적으로 비중 축소 | Tula(연소·열효율·파워트레인)와 GS칼텍스(에너지·공정)의 열역학·유체·시험 검증 성과를 구체화해 비중 확대 | 두산(가스터빈·에너지)·한화(항공엔진·연소)와 직접 시너지가 나는 숨은 강점 |
+| Skills (기술 스택) | `AI & Simulation (PhysicsNeMo, Omniverse)` 최상단 배치 | CAE/CFD (`STAR-CCM+`, `COMSOL`, `OpenFOAM`, 1D 모델링)를 최상단으로 올리고, `Python/Java 매크로 기반 해석 자동화·ROM/대리모델` 순으로 배치 | 현업 실무 툴(Fluent/CFX 유사 상용 CFD) 즉시 투입 가능성 강조 |
+| GitHub / Projects | `NVIDIA PhysicsNeMo & Omniverse Tutorials` 강조 | `STAR-CCM+ Java 매크로 자동화 프레임워크`를 1순위로 올리고, AI 레포는 `CFD 대리모델/PDE 연구`로 간결화 | 대기업 CAE 팀은 반복 해석 자동화·생산성 혁신 경험에 높은 점수 부여 |
+| Academic Papers (2p) | 과거 내연기관(ICE) 논문 비중 축소 권장 | 2009~2017년 MIT/KAIST 연소·열유체 제1저자 논문 6편을 생략 없이 유지 (단, 2026 Joule 최우수 논문상은 최상단 유지) | 가스터빈·항공엔진·추진 분야에서는 연소·열유체 학술 실적 자체가 핵심 무기 |
+| 제출 형식 (국내 양식) | 영문 2페이지 PDF | 핵심 불릿을 국문 경력기술서(프로젝트명 · 기간 · 역할 · 정량 성과) 형태로 별도 준비 | 두산·한화는 국문 채용 포털 입력 및 국문 경력기술서 첨부 비중이 높음 |
+
+=============================================================================================================================
 | 순서 | 구분 | 기업 및 포지션 (근무지) | 비고 / 마감 | URL |
 |---|---|---|---|---|
 | 1 | 마감 임박 | LG CNS — AI Factory(경력) / 해외 석박사 AX (서울) | AX 공고 12/31 오전 확인 | https://www.lgcns.com/kr/careers/apply |
