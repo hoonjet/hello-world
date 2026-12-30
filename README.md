@@ -1,3 +1,21 @@
+| 순서 | 구분 | 기업 및 포지션 (근무지) | 비고 / 마감 | URL |
+|---|---|---|---|---|
+| 1 | 마감 임박 | LG CNS — AI Factory(경력) / 해외 석박사 AX (서울) | AX 공고 12/31 오전 확인 | https://www.lgcns.com/kr/careers/apply |
+| 2 | 최우선 공략 | NVIDIA Korea — Sr. DevRel Manager, Omniverse/Sim (JR2026771, 서울) | Active (커버레터 첨부) | https://jobs.nvidia.com/careers/job/893398110011 |
+| 3 | 최우선 공략 | Synopsys (Ansys) Korea — Sr Staff AE (20010, 서울) | Active (합격률 최상위) | https://careers.synopsys.com/job/seoul/applications-engineering-sr-staff-engineer/44408/104288540544 |
+| 4 | 최우선 공략 | Neural Concept — Solutions Engineer / FDE (서울 하이브리드) | Active (CAE+AX 핵심) | https://jobs.ashbyhq.com/neuralconcept |
+| 5 | 최우선 공략 | Flexcompute — CAE Application Engineer (서울 100% 원격) | Active (재택·3D-IC) | https://jobs.workable.com/company/qdkyPy2Mmw8xoAgSB29L3S/jobs-at-flexcompute-inc. |
+| 6 | 아시아 1순위 | PhysicsX — Principal CFD Engineer (싱가포르) | Active (커버레터 첨부) | https://job-boards.eu.greenhouse.io/physicsx |
+| 7 | 국내 보조 | ASM International — Sr. Engineer I, Simulation (화성) | Active (수원 인접) | https://www.asm.com/open-vacancies/senior-engineer-i-systems-engineering-simulation-4975170101?gh_jid=4975170101 |
+| 8 | 국내 보조 | Siemens EDA Korea — Sr. SW Engineer (531183, 성남) | Active (C++/CUDA 체크) | https://jobs.siemens.com/en_US/externaljobs/JobDetail/531183 |
+| 9 | 아시아 보조 | Firmus Technologies — Senior Thermal Engineer (싱가포르) | Active (액체냉각+ML) | https://bebee.com/sg/companies/firmus-technologies/jobs |
+| 10 | 아시아 보조 | Dell Technologies — Networking Thermal Principal (301919, 대만) | 2027.02.27 마감 (Gold Card) | https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301919 |
+| 11 | 인재풀 | 현대자동차그룹 — 공식 인재풀 (화성 남양 / 의왕) | 상시 등록 | https://talent.hyundai.com/talent/talentSave.hc |
+| 12 | 인재풀 | 네이버클라우드 — 상시 인재풀 (분당 / 판교) | 상시 등록 (Data Center) | https://recruit.navercloudcorp.com/rcrt/list.do |
+| 13 | 인재풀 | SK하이닉스 (SK Careers) — 프로필 등록 (이천 / 분당) | 1월 Monthly hy-way 대기 | https://www.skcareers.com/ |
+| 14 | 인재풀 | NVIDIA Talent Network — 상시 인재풀 등록 (서울/싱가포르) | 키워드 태그 등록 | https://jobs.nvidia.com/careers/join |
+
+====================================================================================================================
 Dear Emily (and the NVIDIA Recruiting Team),
 
 I am writing to apply for the Solutions Architect role within the AI Technology Center for Physical AI in Seoul. After earning my Ph.D. from MIT with a focus on thermal-fluid sciences and numerical modeling, I have spent my career connecting numerical analysis with actual hardware systems. At Tula Technology in Silicon Valley, I worked as a Senior Test Engineer validating dynamic powertrain control algorithms on engine dynamometers and HIL setups, where I calibrated 1D/3D simulation models against high-speed sensor data. More recently, as a Principal Research Engineer at Samsung Electronics, I have led the thermal-fluid design and optimization of Direct-to-Chip (D2C) liquid cooling systems for high-density servers, as well as multi-physics flow modeling for electrochemical water treatment modules.
