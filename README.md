@@ -1,21 +1,4 @@
-### 1. 현재 수정본(`resume (1).pdf`) 최종 수정 체크리스트 (NVIDIA 및 유사 기업용)
 
-| 우선순위 | 위치 | 현재 표기 | 수정 제안 | 이유 |
-|---|---|---|---|---|
-| 필수 | 1p. Samsung Research (Skills) | `NVIDIA PhysicsNemo` | `NVIDIA PhysicsNeMo` | NVIDIA 자사 제품명 오타 (`Nemo` → `NeMo`) |
-| 필수 | 1p. Profile & Samsung Research | `Hands-on experience with ... Omniverse` / `NVIDIA Omniverse` | Profile: `familiarity with the NVIDIA Omniverse ecosystem` / 삼성 Skills: 삭제 | Omniverse 실무 부재에 대한 면접 검증 리스크 사전 차단 |
-| 필수 | 1p. Samsung Research (Skills) | `MATLAB/Simulink,Python(PyTorch` | `MATLAB/Simulink, Python (PyTorch` | 쉼표 뒤·괄호 앞 띄어쓰기 누락 |
-| 필수 | 1p. Personal Profile | `workflows—from` / `Networks — and` | `Networks—and` | 한 문장 내 대시(`—`) 공백 불일치 |
-| 필수 | 1p. GS Caltex | `Product Technology Team,Central R&D Center` | `Product Technology Team, Central R&D Center` | 쉼표 뒤 띄어쓰기 누락 |
-| 필수 | 2p. Patents (2번째) | `having the same , EP4325124A1` | `having the same, EP4325124A1` | 쉼표 앞 불필요한 공백 |
-| 필수 | 2p. Academic Papers (1번째) | `installation location,Journal of` | `installation location, Journal of` | 쉼표 뒤 띄어쓰기 누락 |
-| 권장 | 1p. 전체 (3곳) | `Star-CCM+`, `Numpy`, `LabView` | `STAR-CCM+`, `NumPy`, `LabVIEW` | 공식 상표명 대소문자 통일 |
-| 권장 | 1p. Skills > Miscellaneous | `Git.` | `Git` | 다른 줄과 맞추어 끝 마침표 제거 |
-| 권장 | 1p. 최상단 우측 (학사모 아이콘) | `Changhoon Oh` | `Google Scholar` | 이름 중복 제거 및 링크 식별성 개선 |
-
----
-
-### 2. 두산(에너빌리티) · 한화(에어로스페이스 등) 지원 시 수정 가이드
 
 | 섹션 | NVIDIA 버전 (현재) | 두산 · 한화 지원용 수정 방향 | 수정 이유 |
 |---|---|---|---|
